@@ -1,0 +1,6 @@
+config.json
+leads.json
+webhook_log.json
+__pycache__/
+*.pyc
+.env

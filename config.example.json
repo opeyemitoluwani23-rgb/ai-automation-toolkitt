@@ -1,0 +1,10 @@
+{
+  "email": "your-email@gmail.com",
+  "app_password": "your-gmail-app-password",
+  "followup_days": [1, 3, 7],
+  "scan_days": 3,
+  "priority_senders": [
+    "important-client@example.com",
+    "partner@example.com"
+  ]
+}
